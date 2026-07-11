@@ -10,14 +10,6 @@ itself, see the [senecajs.org](http://senecajs.org) site.
 | ![Voxgig](https://www.voxgig.com/res/img/vgt01r.png) | This open source module is sponsored and supported by [Voxgig](https://www.voxgig.com). |
 |---|---|
 
-## Support
-
-Current Version: 0.1.0
-
-Tested on: Node 0.10.36, Seneca 0.6.1
-
-[Annotated Source Code](http://jmilkiewicz.github.io/seneca-consul-registry/doc/registry.html).
-
 ## Install
 
 ```sh
