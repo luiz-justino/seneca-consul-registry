@@ -1,5 +1,7 @@
 ![Seneca](http://senecajs.org/files/assets/seneca-logo.png)
-> A [Seneca.js][] plugin
+> A [Seneca.js](http://senecajs.org) plugin
+
+# @seneca/consul-registry
 
 This plugin module provides a simple access to key/vaue store of [Consul](https://www.consul.io/).
 This module is a Seneca plugin. For a gentle introduction to Seneca
